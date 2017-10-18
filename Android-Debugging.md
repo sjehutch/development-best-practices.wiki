@@ -1,0 +1,1 @@
+## Find problems you did by accident by enabling strict mode https://developer.android.com/reference/android/os/StrictMode.html

@@ -1,0 +1,1 @@
+[Scrum Guidelines PDF](https://drive.google.com/a/eno8.com/file/d/0B3M-bUqru2vRVmpramJjczZNM1U/view?usp=sharing)
