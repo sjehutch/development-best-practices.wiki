@@ -1,6 +1,6 @@
-CopperMobile has a standardized process for working with Git to ensure understanding across the organization. 
+{Company a} has a standardized process for working with Git to ensure understanding across the organization. 
 
-CopperMobile uses a Git flow based on Vincent Driessen's A Successful Git Branching Model. Here are the fundamental principals of CopperMobile's unique flavor of Git Flow:
+{Company A} uses a Git flow based on Vincent Driessen's A Successful Git Branching Model. Here are the fundamental principals of {Company A}'s unique flavor of Git Flow:
 
 * All development happens on a feature branch
 
@@ -50,4 +50,4 @@ If a hotfix to a release in production is needed, branch from the release tag on
 
 Once a production release candidate build has been produced, it is now necessary to maintain the master branch. The master branch will contain the latest code in production. All updates to the master branch occur by merging from a release branch. Each release candidate is tagged on the master branch so that the release branch can be removed.
 
-CopperMobile Git Flow Best Practices follow a merge always policy.
+{Company A} Git Flow Best Practices follow a merge always policy.
